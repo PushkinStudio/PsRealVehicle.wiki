@@ -19,8 +19,8 @@
 
 Переменная | Тип | Описание
 ---------- | --- | -------------
-**Inherit Wheel Bone Transform** | bool | Если да, то Location и Rotation будут унаследованы от кости с именем Bone Name
-**Bone Name** | FString | Имя кости, положение которой будет использовано для Location и Rotation при включенной опции выше
+**Inherit Wheel Bone Transform** | bool | Если да, то **Location** и **Rotation** будут унаследованы от кости с именем **Bone Name**
+**Bone Name** | FString | Имя кости, положение которой будет использовано для **Location** и **Rotation** при включенной опции выше
 **Location** | FVector | Начальное положение подвески в локальных координатах (Actor Space)
 **Rotation** | FVector | Начальное вращение подвески в локальных координатах (Actor Space)
 **Right Track** | bool | Принадлежность колеса правому траку. Если нет, считаем колесо принадлежащим левому траку
